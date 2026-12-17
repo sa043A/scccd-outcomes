@@ -30,8 +30,7 @@ The State Center Community College District dashboard as an R Shiny app. It has 
 3. Open app.R in RStudio and press Run App.
 
 ## Host it on Posit Cloud (your subscription)
-
-Posit Cloud no longer hosts apps itself. You build and test in a Posit Cloud RStudio project, then publish to Posit Connect Cloud (connect.posit.cloud), which uses the same Posit login.
+You build and test in a Posit Cloud RStudio project, then publish to Posit Connect Cloud (connect.posit.cloud), which uses the same Posit login.
 
 1. At posit.cloud, choose New Project, then New RStudio Project.
 2. In the Files pane, choose Upload and pick scccd-shiny.zip. Posit Cloud unzips it into a scccd-shiny folder.
